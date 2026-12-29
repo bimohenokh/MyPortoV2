@@ -12,11 +12,11 @@
 <header class="header-fixed">
   <a href="#home" class="logo" onclick={closeMenu}><span>&lt;Bimo </span><span>Henokh </span><span>Barata/&gt;</span></a>
   <input checked={light} onchange={toggleTheme} class="container_toggle" type="checkbox" id="switch" name="mode" aria-label="Toggle light theme" />
-  <label for="switch">Toggle</label>
+  <label for="switch">Toggle light theme</label>
   <nav class={{ active: menuOpen }} aria-label="Main navigation">
     <a href="#home" onclick={closeMenu}>Home</a>
-    <a href="#about" onclick={closeMenu}>About me</a>
-    <a href="#project" onclick={closeMenu}>Project</a>
+    <a href="#projects" onclick={closeMenu}>Projects</a>
+    <a href="#about" onclick={closeMenu}>About</a>
     <a href="#contact" onclick={closeMenu}>Contact</a>
     <a href={resume} download class="button">Resume</a>
   </nav>
