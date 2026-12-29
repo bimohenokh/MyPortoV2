@@ -1,14 +1,13 @@
 <script lang="ts">
   import github from '../assets/github.svg';
-  import externalLink from '../assets/external-link.svg';
 </script>
 
 <section class="projects-section" id="projects" aria-labelledby="projects-title">
   <h2 id="projects-title">Selected projects</h2>
   <div class="projects">
     <article class="project">
-      <header><svg width="50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project folder" viewBox="0 0 24 24" fill="none" stroke="#23ce6b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" /></svg><div class="project-links"><a href="https://github.com/bimohenokh/velajar-fe" target="_blank" rel="noreferrer" aria-label="Velajar frontend source on GitHub"><img src={github} alt="" /></a><a href="https://github.com/bimohenokh/velajar-be" target="_blank" rel="noreferrer" aria-label="Velajar backend source on GitHub"><img src={github} alt="" /></a><a href="https://velajar.cs.ui.ac.id" target="_blank" rel="noreferrer" aria-label="Visit Velajar website"><img src={externalLink} alt="" /></a></div></header>
-      <div class="body"><h3>Velajar</h3><p>A 5E-based learning application. I built its Next.js frontend and Django backend.</p></div>
+      <header><svg width="50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project folder" viewBox="0 0 24 24" fill="none" stroke="#23ce6b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" /></svg><div class="project-links"><a href="https://github.com/bimohenokh/velajar-fe" target="_blank" rel="noreferrer" aria-label="Velajar frontend source on GitHub">Frontend code</a><a href="https://github.com/bimohenokh/velajar-be" target="_blank" rel="noreferrer" aria-label="Velajar backend source on GitHub">Backend code</a><a href="https://velajar.cs.ui.ac.id" target="_blank" rel="noreferrer" aria-label="Visit Velajar website">Live site</a></div></header>
+      <div class="body"><h3>Velajar</h3><p>A web application supporting the 5E learning strategy. I built its frontend with Next.js and backend with Django, then deployed it to a virtual machine using Docker Compose and Nginx.</p></div>
       <footer><ul class="tech-list"><li>NextJs</li><li>Django</li><li>Docker</li><li>Nginx</li><li>PostgreSQL</li></ul></footer>
     </article>
     <article class="project">

@@ -7,7 +7,7 @@
   <div class="hero-text">
     <p class="eyebrow">Software Engineer</p>
     <h1>Bimo Henokh Barata</h1>
-    <p class="hero-summary">I build web applications and backend services, with a focus on clear interfaces, reliable APIs, and practical cloud deployment.</p>
+    <p class="hero-summary">I’m a software engineer at Samsung R&amp;D Indonesia focused on infrastructure and deployment automation.</p>
     <div><a href="#projects" class="button">View projects</a></div>
     <div class="social-media" aria-label="Social profiles">
       <a href="https://www.linkedin.com/in/bimo-henokh-barata-311333235/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><img src={linkedin} alt="" /></a>

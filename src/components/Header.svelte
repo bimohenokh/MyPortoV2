@@ -15,8 +15,9 @@
   <label for="switch">Toggle light theme</label>
   <nav class={{ active: menuOpen }} aria-label="Main navigation">
     <a href="#home" onclick={closeMenu}>Home</a>
+    <a href="#experience" onclick={closeMenu}>Experience</a>
     <a href="#projects" onclick={closeMenu}>Projects</a>
-    <a href="#about" onclick={closeMenu}>About</a>
+    <a href="#skills" onclick={closeMenu}>Skills</a>
     <a href="#contact" onclick={closeMenu}>Contact</a>
     <a href={resume} download class="button">Resume</a>
   </nav>
