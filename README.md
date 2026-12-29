@@ -1,21 +1,18 @@
-# bun-react-template
+# Bimo Henokh Barata Portfolio
 
-To install dependencies:
+A client-side single-page portfolio built with Svelte, Vite, and Bun.
 
-```bash
+## Development
+
+```sh
 bun install
+bun run dev
 ```
 
-To start a development server:
+## Production build
 
-```bash
-bun dev
+```sh
+bun run build
 ```
 
-To run for production:
-
-```bash
-bun start
-```
-
-This project was created using `bun init` in bun v1.2.17. [Bun](https://bun.sh) is a fast all-in-one JavaScript runtime.
+The static site is written to `docs/` for GitHub Pages and uses the `/MyPortoV2/` base path.
