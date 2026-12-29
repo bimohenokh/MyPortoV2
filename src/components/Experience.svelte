@@ -10,16 +10,16 @@
     <article class="experience-card">
       <h3>Backend Developer Intern</h3>
       <p class="experience-company">PT. Inti Utama Solusindo (Pharos Group)</p>
-      <p class="experience-date">August 2024 - March 2025</p>
+      <p class="experience-date">Aug 2024 – Mar 2025</p>
       <p>Automated document generation with dynamic templates and optimized PostgreSQL queries to improve API response times.</p>
       <ul class="tech-list" aria-label="Technologies"><li>Python</li><li>Django</li></ul>
     </article>
     <article class="experience-card">
       <h3>Cloud Computing Cohort</h3>
       <p class="experience-company">Bangkit Academy</p>
-      <p class="experience-date">February 2024 - July 2024</p>
+      <p class="experience-date">Feb 2024 – Jul 2024</p>
       <p>Led the deployment of backend services for Silang, a sign language translation application.</p>
-      <ul class="tech-list" aria-label="Technologies"><li>GCP</li><li>Kubernetes</li><li>Terraform</li></ul>
+      <ul class="tech-list" aria-label="Technologies"><li>Google Cloud</li><li>Kubernetes</li><li>Terraform</li></ul>
     </article>
   </div>
 </section>
