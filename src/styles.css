@@ -169,3 +169,10 @@ html.light .experience-featured { border-left-color: var(--green); }
 html.light .experience-card p, html.light .experience-card .experience-date { color: #444; }
 html.light .experience-card .experience-company { color: #212121; }
 @media (max-width: 760px) { .experience-grid { grid-template-columns: 1fr; } .experience-featured { grid-column: auto; } }
+
+.education .education-date { margin-top: .6rem; color: #bdbdbd; font-size: 1.4rem; }
+html.light .education .education-date { color: #555; }
+
+.experience-card, .skill-group { transition: transform .2s ease, background-color .2s ease; }
+.experience-card:hover, .skill-group:hover { transform: translateY(-3px); background: #343034; }
+html.light .experience-card:hover, html.light .skill-group:hover { background: #dedede; }

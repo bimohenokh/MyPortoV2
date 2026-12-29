@@ -1,6 +1,6 @@
 <script lang="ts">
   const skillGroups = [
-    { title: 'Infrastructure & Deployment', skills: ['Kubernetes', 'Terraform', 'CI/CD', 'Google Cloud', 'Docker', 'Podman', 'Nginx'] },
+    { title: 'Infrastructure & Deployment', skills: ['Kubernetes', 'Terraform', 'CI/CD', 'AWS', 'Google Cloud', 'Docker', 'Podman', 'Nginx'] },
     { title: 'Backend', skills: ['Node.js', 'Python', 'Java', 'Go', 'Django', 'Spring', 'FastAPI'] },
     { title: 'Frontend', skills: ['JavaScript', 'TypeScript', 'React', 'Next.js', 'Tailwind CSS'] }
   ];
@@ -14,7 +14,8 @@
       <section class="about-block education" aria-labelledby="education-title">
         <h3 id="education-title">Education</h3>
         <h4>Bachelor of Computer Science</h4>
-        <p>Universitas Indonesia, Depok | August 2021 - September 2025</p>
+        <p>Universitas Indonesia, Depok</p>
+        <p class="education-date"><time datetime="2021-08">Aug 2021</time> – <time datetime="2025-09">Sep 2025</time></p>
       </section>
 
       <section class="skills" aria-labelledby="skills-title">
